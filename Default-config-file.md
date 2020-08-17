@@ -1,7 +1,9 @@
 <pre>
 general:
   #language
-  lang: de_de
+  lang: en_us
+  #Name size for pets include color codes
+  namesize: 15
 </pre>
 
 
