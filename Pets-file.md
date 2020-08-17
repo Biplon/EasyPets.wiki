@@ -1,4 +1,4 @@
-**Petname(Changes break old pets!),EntityType,Item(Changes break old pets!),Variant**
+**Petname(Changes break old pets!),EntityType(Do not change!),Item(Changes break old pets!),Variant(Do not change!)**
 <pre>
 Willi,BEE,HONEYCOMB
 Tom1,CAT,SALMON,0
