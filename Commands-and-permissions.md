@@ -8,4 +8,4 @@ Command: /epchangename <name>
 Description: Hold the pet in main hand and execute the command.
 Usage: /epchangename &6Miau
 Permission: ep.changename and for colored name ep.changenamecolor
-<pre/> 
+</pre> 
