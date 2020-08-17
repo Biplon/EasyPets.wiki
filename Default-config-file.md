@@ -1,1 +1,8 @@
-Default config file
+<pre>
+general:
+  #language
+  lang: de_de
+<pre/>
+
+
+
